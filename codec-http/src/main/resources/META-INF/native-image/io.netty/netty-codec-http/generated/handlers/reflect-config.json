@@ -7,6 +7,13 @@
     "queryAllPublicMethods": true
   },
   {
+    "name": "io.netty.handler.codec.http.HttpBrotliDecoder",
+    "condition": {
+      "typeReachable": "io.netty.handler.codec.http.HttpBrotliDecoder"
+    },
+    "queryAllPublicMethods": true
+  },
+  {
     "name": "io.netty.handler.codec.http.HttpClientCodec",
     "condition": {
       "typeReachable": "io.netty.handler.codec.http.HttpClientCodec"
